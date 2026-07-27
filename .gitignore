@@ -1,0 +1,68 @@
+# ---------------------------------------------------------------------------
+# SECRETS — never commit. .env holds live Shoonya credentials:
+# password, TOTP secret, and API secret. Only .env.example is tracked.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Kill switch is runtime state, not source. Its presence halts order placement,
+# so committing it would silently disable trading on a fresh clone.
+KILL_SWITCH
+
+# ---------------------------------------------------------------------------
+# Runtime output — regenerated on every run
+# ---------------------------------------------------------------------------
+*.log
+paper_trading_logs/
+paper_trading_logs_demo/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# Claude Code local state
+# ---------------------------------------------------------------------------
+.claude/.cc-writes/
+.claude/plans/
+.claude/settings.local.json

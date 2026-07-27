@@ -1,0 +1,13 @@
+{
+  "sandbox": {
+    "network": {
+      "allow": [
+        { "host": "query1.finance.yahoo.com" },
+        { "host": "query2.finance.yahoo.com" },
+        { "host": "finance.yahoo.com" },
+        { "host": "fc.yahoo.com" },
+        { "host": "*.finance.yahoo.com" }
+      ]
+    }
+  }
+}
